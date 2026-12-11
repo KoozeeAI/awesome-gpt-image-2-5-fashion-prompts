@@ -1,5 +1,5 @@
 {
-  "case_count": 22,
+  "case_count": 29,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -22,6 +22,61 @@
       "raw_model": "GPT IMAGE 2.5",
       "source_path": "cases/burgundy-leather-tote-merch-poster.md",
       "title": "Burgundy Leather Tote Merch Poster"
+    },
+    {
+      "content_category": "Product Photo",
+      "fashion_use_case": "Fashion catalog and ecommerce photography",
+      "filename": "burgundy-top-ecommerce-catalog-collage.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Tops",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/burgundy-top-ecommerce-catalog-collage.md",
+      "title": "Burgundy Top Ecommerce Catalog Collage"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Luxury fashion editorial portrait",
+      "filename": "couture-gown-mirror-lake-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Dress",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/couture-gown-mirror-lake-fashion-editorial.md",
+      "title": "Couture Gown Mirror Lake Fashion Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Luxury jewelry campaign poster",
+      "filename": "dark-luxury-jewelry-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Jewelry",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/dark-luxury-jewelry-campaign-poster.md",
+      "title": "Dark Luxury Jewelry Campaign Poster"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Luxury high-jewelry campaign poster and product photography",
+      "filename": "emerald-diamond-necklace-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Jewelry",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/emerald-diamond-necklace-campaign-poster.md",
+      "title": "Emerald Diamond Necklace Campaign Poster"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Fashion campaign poster",
+      "filename": "futuristic-streetwear-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Streetwear",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/futuristic-streetwear-campaign-poster.md",
+      "title": "Futuristic Streetwear Campaign Poster"
     },
     {
       "content_category": "Not specified",
@@ -146,6 +201,17 @@
     },
     {
       "content_category": "Fashion Editorial",
+      "fashion_use_case": "Multi-outfit fashion editorial collage",
+      "filename": "menswear-capsule-wardrobe-editorial-collage.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Full Outfit",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/menswear-capsule-wardrobe-editorial-collage.md",
+      "title": "Menswear Capsule Wardrobe Editorial Collage"
+    },
+    {
+      "content_category": "Fashion Editorial",
       "fashion_use_case": "Fashion editorial poster with coordinated hat-and-blouse outfit styling",
       "filename": "minimalist-burnt-orange-fashion-editorial-poster-with-panel-cutout.md",
       "media_type": "Image",
@@ -187,6 +253,17 @@
       "raw_model": "GPT Image 2.5",
       "source_path": "cases/overhead-racing-suit-campaign-poster.md",
       "title": "Overhead Racing Suit Campaign Poster"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Korean fashion editorial",
+      "filename": "pastel-crochet-outfit-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-5",
+      "product_category": "Full Outfit",
+      "raw_model": "GPT Image 2.5",
+      "source_path": "cases/pastel-crochet-outfit-fashion-editorial.md",
+      "title": "Pastel Crochet Outfit Fashion Editorial"
     },
     {
       "content_category": "Campaign Poster",

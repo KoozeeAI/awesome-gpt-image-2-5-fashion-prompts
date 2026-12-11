@@ -41,11 +41,11 @@ GPT Image 2.5 is an AI image generation model. In fashion workflows, it can supp
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 22 |
-| Image Prompts | 20 |
+| Total Prompts | 29 |
+| Image Prompts | 27 |
 | Video Prompts | 2 |
-| Product Categories | 10 |
-| Fashion Use Cases | 22 |
+| Product Categories | 11 |
+| Fashion Use Cases | 29 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -139,7 +139,190 @@ The tote must remain visually faithful to the reference:
 
 ---
 
-### No. 3: GPT Image 2.5 Forbidden City Ming Hanfu editorial with face identity lock
+### No. 3: Burgundy Top Ecommerce Catalog Collage
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HWwFIuBasAAZk72.jpg" width="460" alt="Burgundy Top Ecommerce Catalog Collage">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Tops · Fashion catalog and ecommerce photography · Image.
+
+#### 💬 Prompt Preview
+
+```
+👇
+Stylish fashion catalog shoot blending streetwear and luxury branding. Female model wearing burgundy slim-fit top and ivory tailored pants, posed in confident relaxed positions across multiple duplicated frames. Slight perspective tilt, dynamic layout collage, soft daylight studio lighting with warm tone grading. Modern shopping website aesthetic, minimal UI-inspired composition, high resolution fashion photography.
+
+ #Ecommerce #AIart #GenAI
+```
+
+**[View full prompt →](./cases/burgundy-top-ecommerce-catalog-collage.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Fashion catalog and ecommerce photography
+- **Content Category:** Product Photo
+- **Product Category:** Tops
+- **Creator:** ZDuo.MoreAi (@ZDuo_MoreAi)
+- **Source:** [View original source](https://x.com/ZDuo_MoreAi/status/2120381002354696636)
+
+---
+
+### No. 4: Couture Gown Mirror Lake Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYJlFMhbwAAZsmO.jpg" width="460" alt="Couture Gown Mirror Lake Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Luxury fashion editorial portrait · Image.
+
+#### 💬 Prompt Preview
+
+```
+Aspect Ratio: 4:5
+
+An award-winning ultra-cinematic black-and-white fine art fashion portrait with perfect mirror symmetry.
+
+The camera is positioned only a few centimetres above the surface of an endless mirror-like black lake using an ultra-low water-level perspective. The composition is perfectly centred, creating an almost identical upper and lower half.
+
+A beautiful woman stands on the surface of an endless black mirror lake captured in a powerful modern high-fashion movement pose. She appears as if she has just taken a slow, elegant step forward — one leg slightly ahead with the heel subtly lifted above the water, creating a feeling of motion and confidence.
+
+Her body has a graceful natural twist at the waist, creating a sculptural feminine silhouette. One hand gently gathers the flowing fabric of her couture gown while the other arm hangs naturally with effortless elegance. Her shoulders are relaxed, chin slightly raised, and her face turns toward the camera with a calm, mysteri
+```
+...
+
+**[View full prompt →](./cases/couture-gown-mirror-lake-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury fashion editorial portrait
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** Anika (@Just_Anika_Here)
+- **Source:** [View original source](https://x.com/Just_Anika_Here/status/2126503847342256592)
+
+---
+
+### No. 5: Dark Luxury Jewelry Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HVk9O0vbwAA_zvm.jpg" width="460" alt="Dark Luxury Jewelry Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Jewelry · Luxury jewelry campaign poster · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a premium overseas luxury jewelry campaign poster for original brand NOIRÉLIA, centered on THE VEIL RELIC COLLECTION. The image is a full-bleed vertical 2x2 editorial macro collage with dark beauty photography, black negative space, tactile lace, wet skin highlights, black satin glove texture, pearl-crystal jewelry, and a glossy black scarab brooch. The concept is quiet dark ornament: beauty hidden in shadow through intimate fragments of face, hand, skin, lace, pearl, and black crystal.
+
+Divide the poster into four equal rectangular panels with clean internal seams and no outer decorative border. Use extreme macro close-up framing in every panel. Upper-left: a 20+ adult model’s eyes and upper face partly veiled by black lace. Upper-right: a black satin-gloved hand holding one pearl between the fingers, with a fine crystal bracelet at the wrist. Lower-left: a glossy black scarab-shaped brooch resting on textured skin or matte black fabric, wrapped with a fine crystal chain. Lower
+```
+...
+
+**[View full prompt →](./cases/dark-luxury-jewelry-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury jewelry campaign poster
+- **Content Category:** Campaign Poster
+- **Product Category:** Jewelry
+- **Creator:** Loriel.AI (@ou_zhen599)
+- **Source:** [View original source](https://x.com/ou_zhen599/status/2114788899461689844)
+
+---
+
+### No. 6: Emerald Diamond Necklace Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HU14G_XbwAAVOVP.jpg" width="460" alt="Emerald Diamond Necklace Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Jewelry · Luxury high-jewelry campaign poster and product photography · Image.
+
+#### 💬 Prompt Preview
+
+```
+A Cannes-level luxury high-jewelry campaign poster for the fictional maison NOURÉLLE, featuring a hyper-real emerald-and-diamond statement necklace on a deep emerald velvet bust as the absolute hero. The image must merge regal atmosphere, collector-grade material precision, and curator-level restraint. Preserve the core structure: a centered bust on a stone pedestal within a warm palace interior, with soft draped textile in the foreground, gentle atmospheric haze, carved architectural depth, and refined typography in the upper negative space. The necklace must remain the undisputed focus.
+
+Use a vertical poster format, straight-on to slightly low angle, with a centered hero axis and strong symmetry softened by natural asymmetry in fabric folds and haze. The emerald velvet bust occupies the central field with commanding clarity, standing on a pale carved stone pedestal. The lower foreground holds a translucent gold-beige embroidered textile flowing around the pedestal base in controlled
+```
+...
+
+**[View full prompt →](./cases/emerald-diamond-necklace-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury high-jewelry campaign poster and product photography
+- **Content Category:** Campaign Poster
+- **Product Category:** Jewelry
+- **Creator:** Loriel.AI (@ou_zhen599)
+- **Source:** [View original source](https://x.com/ou_zhen599/status/2111475885190873445)
+
+---
+
+### No. 7: Futuristic Streetwear Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HWzuAwlbAAE9438.jpg" width="460" alt="Futuristic Streetwear Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Streetwear · Fashion campaign poster · Image.
+
+#### 💬 Prompt Preview
+
+```
+：
+
+Luxury futuristic streetwear campaign poster featuring a confident athletic girl sitting on a gigantic oversized retro gaming controller instead of sunglasses, clean editorial advertising aesthetic, massive bold typography in the background saying “ENERGY”, glossy reflective floor, cinematic studio lighting, pastel neon color palette with lavender, silver, and soft cyan tones.
+The girl has curly shoulder-length hair, relaxed confident attitude, wearing an oversized white graphic T-shirt, loose black athletic shorts, high white socks, and modern sneakers. Casual sporty fashion styling, natural makeup, youthful Gen-Z streetwear vibe. She is casually seated on top of the giant gaming controller with one leg hanging down and one knee raised, looking away from the camera with cool effortless confidence.
+The oversized gaming controller is ultra detailed with futuristic buttons, glowing accents, premium matte materials, and soft LED reflections. Minimal luxury branding on the controller si
+```
+...
+
+**[View full prompt →](./cases/futuristic-streetwear-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Fashion campaign poster
+- **Content Category:** Campaign Poster
+- **Product Category:** Streetwear
+- **Creator:** ZDuo.MoreAi (@ZDuo_MoreAi)
+- **Source:** [View original source](https://x.com/ZDuo_MoreAi/status/2120482420302467211)
+
+---
+
+### No. 8: GPT Image 2.5 Forbidden City Ming Hanfu editorial with face identity lock
 
 #### 🖼️ Result Preview
 
@@ -176,7 +359,7 @@ SCENE — WINTER AT THE FORBIDDEN CITY: a long red-walled corridor of the Beijin
 
 ---
 
-### No. 4: Hot-Pink Sunglasses Street Campaign Poster
+### No. 9: Hot-Pink Sunglasses Street Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -213,7 +396,7 @@ The model forms a strong central vertical axis. Fluorescent hot-pink circles sit
 
 ---
 
-### No. 5: Ivory Padded Duffel Campaign Poster
+### No. 10: Ivory Padded Duffel Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -250,7 +433,7 @@ The ivory duffel anchors the bottom center as a rounded horizontal mass. The mod
 
 ---
 
-### No. 6: Japanese Y2K Street Fashion Editorial
+### No. 11: Japanese Y2K Street Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -283,7 +466,7 @@ A curated AI fashion prompt for Full Outfit · Y2K Japanese street fashion magaz
 
 ---
 
-### No. 7: Korean Outfit Lookbook Animation Video
+### No. 12: Korean Outfit Lookbook Animation Video
 
 #### ▶️ Video Preview
 
@@ -328,7 +511,7 @@ At the same time, every product cutout inside the item panel rotates in place on
 
 ---
 
-### No. 8: Luxury Burgundy Sandal Footwear Commercial
+### No. 13: Luxury Burgundy Sandal Footwear Commercial
 
 #### ▶️ Video Preview
 
@@ -378,7 +561,7 @@ Dark futuristic fashion runway.
 
 ---
 
-### No. 9: Luxury Footwear Hosiery Campaign Poster
+### No. 14: Luxury Footwear Hosiery Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -413,7 +596,7 @@ Medium full-body studio framing on a white seamless background, slightly low eye
 
 ---
 
-### No. 10: Luxury Shopping Bag Campaign Poster
+### No. 15: Luxury Shopping Bag Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -448,7 +631,7 @@ Use a vertical poster format at eye level to slightly low angle, with a large pa
 
 ---
 
-### No. 11: Luxury Spy Handbag Red Carpet Commercial
+### No. 16: Luxury Spy Handbag Red Carpet Commercial
 
 #### 🖼️ Result Preview
 
@@ -483,7 +666,7 @@ TITLE: AGENT DUO CANTIK — SPY BAG RED CARPETDURATION: 30 secondsASPECT RATIO: 
 
 ---
 
-### No. 12: Luxury Swimwear Underwater Campaign Poster
+### No. 17: Luxury Swimwear Underwater Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -520,7 +703,7 @@ The model forms a long central vertical figure suspended in turquoise water. The
 
 ---
 
-### No. 13: Maroon Canvas High-Top Campaign Poster
+### No. 18: Maroon Canvas High-Top Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -557,7 +740,41 @@ A large faded teal rectangle fills most of the background, with the oversized ti
 
 ---
 
-### No. 14: Minimalist burnt-orange fashion editorial poster with panel cutout
+### No. 19: Menswear Capsule Wardrobe Editorial Collage
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYBeTMsbYAEb7Lp.jpg" width="460" alt="Menswear Capsule Wardrobe Editorial Collage">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Multi-outfit fashion editorial collage · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a freeform fashion-editorial collage of me in 8 distinct full-body casual wear, arranged organically on a clean cream studio backdrop. Keep my face identical across all looks, w/ consistent proportions that visually read as around (height) w/o stating height. Include subtle handwritten-style arrows & labels highlighting key pieces. Avoid any grids, borders, or boxed layouts.
+
+#MensStyle #CapsuleWardrobe #GPTImage
+```
+
+**[View full prompt →](./cases/menswear-capsule-wardrobe-editorial-collage.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Multi-outfit fashion editorial collage
+- **Content Category:** Fashion Editorial
+- **Product Category:** Full Outfit
+- **Creator:** ZDuo.MoreAi (@ZDuo_MoreAi)
+- **Source:** [View original source](https://x.com/ZDuo_MoreAi/status/2126278361848881223)
+
+---
+
+### No. 20: Minimalist burnt-orange fashion editorial poster with panel cutout
 
 #### 🖼️ Result Preview
 
@@ -596,7 +813,7 @@ Use warm studio lighting, soft natural skin texture, subtle shadows,
 
 ---
 
-### No. 15: Minimalist Vogue-style editorial cover with oversized white shirt
+### No. 21: Minimalist Vogue-style editorial cover with oversized white shirt
 
 #### 🖼️ Result Preview
 
@@ -631,7 +848,7 @@ At the top, add a large black high-fashion magazine masthead reading “VOG
 
 ---
 
-### No. 16: Monochrome Streetwear Jersey Campaign Poster
+### No. 22: Monochrome Streetwear Jersey Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -674,7 +891,7 @@ Add a ch
 
 ---
 
-### No. 17: Overhead Racing Suit Campaign Poster
+### No. 23: Overhead Racing Suit Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -711,7 +928,39 @@ The top-cropped car creates the first heavy black mechanical shape. The walking 
 
 ---
 
-### No. 18: Powder-Blue Trunk Bag Campaign Poster
+### No. 24: Pastel Crochet Outfit Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HXBbS50a4AErYhL.jpg" width="460" alt="Pastel Crochet Outfit Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Korean fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+A beautiful young woman with long, flowing dark wavy hair, wearing a soft pink bow hair accessory, posing elegantly outdoors. She is dressed in a pastel yellow crochet sweater with delicate pink floral details and ruffled cuffs, paired with high-waisted wide-leg pale yellow trousers and clean white platform sneakers. She carries a cute cream-colored canvas tote bag featuring a fluffy white bunny plush charm with a pink bow. One leg slightly bent in a playful pose, gently touching her hair, looking to the side with a soft natural smile. Beautiful pink flowers in a planter beside her, elegant modern architectural background, warm afternoon sunlight, delicate shadows, dreamy spring atmosphere, Korean fashion editorial photography, soft pastel color palette, photorealistic skin texture, full-body fashion photography, natural proportions, 4K, highly detailed, vertical 9:16 composition. No text, no watermark.
+```
+
+**[View full prompt →](./cases/pastel-crochet-outfit-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.5
+- **Media Type:** Image
+- **Fashion Use Case:** Korean fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Full Outfit
+- **Creator:** Rubi (@AIwithRubii)
+- **Source:** [View original source](https://x.com/AIwithRubii/status/2121295818972164297)
+
+---
+
+### No. 25: Powder-Blue Trunk Bag Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -748,7 +997,7 @@ Two tall red sculptural slabs stand at the left and right edges, with cool teal 
 
 ---
 
-### No. 19: Rouge Fold Evening Dress Campaign Poster
+### No. 26: Rouge Fold Evening Dress Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -785,7 +1034,7 @@ The model and dress form the main photographic layer. A square embedded product 
 
 ---
 
-### No. 20: Scarlet Resort Knit Dress Campaign Poster
+### No. 27: Scarlet Resort Knit Dress Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -822,7 +1071,7 @@ The scarlet knit dress is the dominant product mass, forming a rounded sculptura
 
 ---
 
-### No. 21: White Tank Denim Editorial Portrait
+### No. 28: White Tank Denim Editorial Portrait
 
 #### 🖼️ Result Preview
 
@@ -855,7 +1104,7 @@ Hyper-realistic IMAX-level Netflix-style cinematic fashion editorial portrait, 9
 
 ---
 
-### No. 22: Y2K Luxury Sneaker Campaign Editorial
+### No. 29: Y2K Luxury Sneaker Campaign Editorial
 
 #### 🖼️ Result Preview
 
@@ -914,6 +1163,8 @@ Discover a fashion prompt → review the result → open the complete prompt →
 - [Kling 4.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-kling-4-fashion-prompts)
 - [GPT Image 2 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-fashion-prompts)
 - [Seedance 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-5-fashion-prompts)
+- [GPT Image 2.6 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-6-fashion-prompts)
+- [Seedance 2.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-0-fashion-prompts)
 
 ## 📚 Source & Attribution
 

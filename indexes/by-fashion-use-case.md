@@ -16,6 +16,14 @@ Explore prompts by their intended fashion use case.
 
 - [Hot-Pink Sunglasses Street Campaign Poster](../cases/hot-pink-sunglasses-street-campaign-poster.md)
 
+### Fashion campaign poster (1)
+
+- [Futuristic Streetwear Campaign Poster](../cases/futuristic-streetwear-campaign-poster.md)
+
+### Fashion catalog and ecommerce photography (1)
+
+- [Burgundy Top Ecommerce Catalog Collage](../cases/burgundy-top-ecommerce-catalog-collage.md)
+
 ### Fashion editorial poster with coordinated hat-and-blouse outfit styling (1)
 
 - [Minimalist burnt-orange fashion editorial poster with panel cutout](../cases/minimalist-burnt-orange-fashion-editorial-poster-with-panel-cutout.md)
@@ -32,13 +40,29 @@ Explore prompts by their intended fashion use case.
 
 - [White Tank Denim Editorial Portrait](../cases/white-tank-denim-editorial-portrait.md)
 
+### Korean fashion editorial (1)
+
+- [Pastel Crochet Outfit Fashion Editorial](../cases/pastel-crochet-outfit-fashion-editorial.md)
+
 ### Luxury catalog lookbook animation with synchronized full-outfit model turn and rotating product cutouts (1)
 
 - [Korean Outfit Lookbook Animation Video](../cases/korean-outfit-lookbook-animation-video.md)
 
+### Luxury fashion editorial portrait (1)
+
+- [Couture Gown Mirror Lake Fashion Editorial](../cases/couture-gown-mirror-lake-fashion-editorial.md)
+
 ### Luxury handbag product commercial poster with hero-product fidelity (1)
 
 - [Powder-Blue Trunk Bag Campaign Poster](../cases/powder-blue-trunk-bag-campaign-poster.md)
+
+### Luxury high-jewelry campaign poster and product photography (1)
+
+- [Emerald Diamond Necklace Campaign Poster](../cases/emerald-diamond-necklace-campaign-poster.md)
+
+### Luxury jewelry campaign poster (1)
+
+- [Dark Luxury Jewelry Campaign Poster](../cases/dark-luxury-jewelry-campaign-poster.md)
 
 ### Luxury product-sheet campaign poster with hero garment, satin fold construction fidelity, and embedded detail card aligned to the same dress (1)
 
@@ -51,6 +75,10 @@ Explore prompts by their intended fashion use case.
 ### Luxury streetwear editorial campaign poster with specified jersey-and-denim styling (1)
 
 - [Monochrome Streetwear Jersey Campaign Poster](../cases/monochrome-streetwear-jersey-campaign-poster.md)
+
+### Multi-outfit fashion editorial collage (1)
+
+- [Menswear Capsule Wardrobe Editorial Collage](../cases/menswear-capsule-wardrobe-editorial-collage.md)
 
 ### Premium luxury handbag product commercial with strict cross-shot bag design, material, and hardware consistency (1)
 

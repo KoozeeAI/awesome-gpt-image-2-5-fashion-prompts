@@ -44,10 +44,6 @@ Explore prompts by their intended fashion use case.
 
 - [Pastel Crochet Outfit Fashion Editorial](../cases/pastel-crochet-outfit-fashion-editorial.md)
 
-### Luxury catalog lookbook animation with synchronized full-outfit model turn and rotating product cutouts (1)
-
-- [Korean Outfit Lookbook Animation Video](../cases/korean-outfit-lookbook-animation-video.md)
-
 ### Luxury fashion editorial portrait (1)
 
 - [Couture Gown Mirror Lake Fashion Editorial](../cases/couture-gown-mirror-lake-fashion-editorial.md)
@@ -108,14 +104,6 @@ Explore prompts by their intended fashion use case.
 
 - [Burgundy Leather Tote Merch Poster](../cases/burgundy-leather-tote-merch-poster.md)
 
-### Reference-locked luxury sandal cinematic footwear advertising with strict product consistency (1)
-
-- [Luxury Burgundy Sandal Footwear Commercial](../cases/luxury-burgundy-sandal-footwear-commercial.md)
-
 ### Streetwear sneaker product poster with worn-on-foot hero and isolated catalog cutout (1)
 
 - [Maroon Canvas High-Top Campaign Poster](../cases/maroon-canvas-high-top-campaign-poster.md)
-
-### Y2K Japanese street fashion magazine-style editorial with specified outfit, footwear, and accessories (1)
-
-- [Japanese Y2K Street Fashion Editorial](../cases/japanese-y2k-street-fashion-editorial.md)

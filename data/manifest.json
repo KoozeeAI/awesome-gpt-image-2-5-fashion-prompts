@@ -1,5 +1,5 @@
 {
-  "case_count": 29,
+  "case_count": 26,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -110,39 +110,6 @@
       "raw_model": "GPT Image 2.5",
       "source_path": "cases/ivory-padded-duffel-campaign-poster.md",
       "title": "Ivory Padded Duffel Campaign Poster"
-    },
-    {
-      "content_category": "Fashion Editorial",
-      "fashion_use_case": "Y2K Japanese street fashion magazine-style editorial with specified outfit, footwear, and accessories",
-      "filename": "japanese-y2k-street-fashion-editorial.md",
-      "media_type": "Image",
-      "normalized_model_key": "gpt-image-2-5",
-      "product_category": "Full Outfit",
-      "raw_model": "GPT Image 2.5",
-      "source_path": "cases/japanese-y2k-street-fashion-editorial.md",
-      "title": "Japanese Y2K Street Fashion Editorial"
-    },
-    {
-      "content_category": "Lookbook Video",
-      "fashion_use_case": "Luxury catalog lookbook animation with synchronized full-outfit model turn and rotating product cutouts",
-      "filename": "korean-outfit-lookbook-animation-video.md",
-      "media_type": "Video",
-      "normalized_model_key": "gpt-image-2-5",
-      "product_category": "Full Outfit",
-      "raw_model": "GPT Image 2.5",
-      "source_path": "cases/korean-outfit-lookbook-animation-video.md",
-      "title": "Korean Outfit Lookbook Animation Video"
-    },
-    {
-      "content_category": "Product Commercial",
-      "fashion_use_case": "Reference-locked luxury sandal cinematic footwear advertising with strict product consistency",
-      "filename": "luxury-burgundy-sandal-footwear-commercial.md",
-      "media_type": "Video",
-      "normalized_model_key": "gpt-image-2-5",
-      "product_category": "Shoes",
-      "raw_model": "GPT IMAGE 2.5",
-      "source_path": "cases/luxury-burgundy-sandal-footwear-commercial.md",
-      "title": "Luxury Burgundy Sandal Footwear Commercial"
     },
     {
       "content_category": "Campaign Poster",

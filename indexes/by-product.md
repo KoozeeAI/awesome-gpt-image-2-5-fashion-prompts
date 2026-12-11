@@ -25,9 +25,8 @@ Explore prompts by the fashion product featured in each case.
 
 - [Luxury Swimwear Underwater Campaign Poster](../cases/luxury-swimwear-underwater-campaign-poster.md)
 
-### Shoes (3)
+### Shoes (2)
 
-- [Luxury Burgundy Sandal Footwear Commercial](../cases/luxury-burgundy-sandal-footwear-commercial.md)
 - [Maroon Canvas High-Top Campaign Poster](../cases/maroon-canvas-high-top-campaign-poster.md)
 - [Y2K Luxury Sneaker Campaign Editorial](../cases/y2k-luxury-sneaker-campaign-editorial.md)
 
@@ -48,10 +47,8 @@ Explore prompts by the fashion product featured in each case.
 
 - [Hot-Pink Sunglasses Street Campaign Poster](../cases/hot-pink-sunglasses-street-campaign-poster.md)
 
-### Full Outfit (6)
+### Full Outfit (4)
 
-- [Japanese Y2K Street Fashion Editorial](../cases/japanese-y2k-street-fashion-editorial.md)
-- [Korean Outfit Lookbook Animation Video](../cases/korean-outfit-lookbook-animation-video.md)
 - [Menswear Capsule Wardrobe Editorial Collage](../cases/menswear-capsule-wardrobe-editorial-collage.md)
 - [Overhead Racing Suit Campaign Poster](../cases/overhead-racing-suit-campaign-poster.md)
 - [Pastel Crochet Outfit Fashion Editorial](../cases/pastel-crochet-outfit-fashion-editorial.md)

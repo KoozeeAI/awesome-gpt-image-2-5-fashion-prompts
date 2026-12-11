@@ -8,16 +8,14 @@ Explore prompts by their primary fashion output type.
 
 - [Burgundy Top Ecommerce Catalog Collage](../cases/burgundy-top-ecommerce-catalog-collage.md)
 
-### Product Commercial (2)
+### Product Commercial (1)
 
-- [Luxury Burgundy Sandal Footwear Commercial](../cases/luxury-burgundy-sandal-footwear-commercial.md)
 - [Luxury Spy Handbag Red Carpet Commercial](../cases/luxury-spy-handbag-red-carpet-commercial.md)
 
-### Fashion Editorial (9)
+### Fashion Editorial (8)
 
 - [1960s Car Mirror Fashion Editorial](../cases/1960s-car-mirror-fashion-editorial.md)
 - [Couture Gown Mirror Lake Fashion Editorial](../cases/couture-gown-mirror-lake-fashion-editorial.md)
-- [Japanese Y2K Street Fashion Editorial](../cases/japanese-y2k-street-fashion-editorial.md)
 - [Menswear Capsule Wardrobe Editorial Collage](../cases/menswear-capsule-wardrobe-editorial-collage.md)
 - [Minimalist burnt-orange fashion editorial poster with panel cutout](../cases/minimalist-burnt-orange-fashion-editorial-poster-with-panel-cutout.md)
 - [Minimalist Vogue-style editorial cover with oversized white shirt](../cases/minimalist-vogue-style-editorial-cover-with-oversized-white-shirt.md)
@@ -42,10 +40,6 @@ Explore prompts by their primary fashion output type.
 - [Powder-Blue Trunk Bag Campaign Poster](../cases/powder-blue-trunk-bag-campaign-poster.md)
 - [Rouge Fold Evening Dress Campaign Poster](../cases/rouge-fold-evening-dress-campaign-poster.md)
 - [Scarlet Resort Knit Dress Campaign Poster](../cases/scarlet-resort-knit-dress-campaign-poster.md)
-
-### Lookbook Video (1)
-
-- [Korean Outfit Lookbook Animation Video](../cases/korean-outfit-lookbook-animation-video.md)
 
 ### Not specified (1)
 

@@ -41,11 +41,10 @@ GPT Image 2.5 is an AI image generation model. In fashion workflows, it can supp
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 29 |
-| Image Prompts | 27 |
-| Video Prompts | 2 |
+| Total Prompts | 26 |
+| Image Prompts | 26 |
 | Product Categories | 11 |
-| Fashion Use Cases | 29 |
+| Fashion Use Cases | 26 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -433,135 +432,7 @@ The ivory duffel anchors the bottom center as a rounded horizontal mass. The mod
 
 ---
 
-### No. 11: Japanese Y2K Street Fashion Editorial
-
-#### 🖼️ Result Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HVSJtT7bUAAQ0nK.jpg" width="460" alt="Japanese Y2K Street Fashion Editorial">
-</div>
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Full Outfit · Y2K Japanese street fashion magazine-style editorial with specified outfit, footwear, and accessories · Image.
-
-#### 💬 Prompt Preview
-
-```
-9:16 vertical composition, ultra-photorealistic live-action fashion photography, Japanese street fashion editorial, Y2K street portrait, Japanese soft-focus street photography, soft glow, high bloom, slight blur, dreamy haze, and an airy analog film aesthetic.  **Subject:** A clearly adult East Asian woman, aged 23–27, with a naturally slim figure, fair warm-toned creamy skin, a small delicate oval face, subtly upturned cat-like eyes, deep brown irises, and soft nude-pink lips. She exudes a cool, effortlessly sensual, languid, and confident attitude.  **Hairstyle & Makeup:** Dark brown hair styled in a messy high updo with a loose, slightly undone bun. Wispy, slightly wet-looking bangs frame her forehead, with a few delicate strands naturally falling along her cheeks.  Low-saturation Japanese retro smoky makeup, soft taupe and gray-brown eyeshadow, long naturally defined eyelashes, subtle peach blush, and glossy nude-pink lips. Delicate, realistic skin texture with a soft luminous fini
-```
-...
-
-**[View full prompt →](./cases/japanese-y2k-street-fashion-editorial.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT Image 2.5
-- **Media Type:** Image
-- **Fashion Use Case:** Y2K Japanese street fashion magazine-style editorial with specified outfit, footwear, and accessories
-- **Content Category:** Fashion Editorial
-- **Product Category:** Full Outfit
-- **Creator:** BubbleBrain (@BubbleBrain)
-- **Source:** [View original source](https://x.com/BubbleBrain/status/2113465711997960629)
-
----
-
-### No. 12: Korean Outfit Lookbook Animation Video
-
-#### ▶️ Video Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/amplify_video_thumb/2102454105415581696/img/lvihHRx34pyYo-fZ.jpg" width="460" alt="Korean Outfit Lookbook Animation Video">
-</div>
-
-**[Watch original video →](https://x.com/AI__TSUBAKI/status/2102459655700287648)**
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Full Outfit · Luxury catalog lookbook animation with synchronized full-outfit model turn and rotating product cutouts · Video.
-
-#### 💬 Prompt Preview
-
-```
-Korean outfit style board
-
-GPT Image 2.5 and Seedance 2.5 on @renoiseaijp
-
-Prompt:
-
-A clean, premium 4-second fashion lookbook animation starting from the first frame. The entire layout stays exactly as shown: same background, same cream item panel, same captions, same crown icons, same wordmark, same framing.
-
-The model on the right turns a full 360° on the spot the way a real fashion model does on set: she steps her feet around naturally, shifting her weight from one leg to the other as she turns, her arms moving freely and her shoulders relaxed. As she comes around to the back she glances over her shoulder, and as she returns to face the camera she settles into a new, different confident model pose. Natural posture, realistic cloth physics; hair, hems and accessories swing and settle with the motion. She stays in the same spot and at the same size in frame throughout.
-
-At the same time, every product cutout inside the item panel rotates in place on its own vertical axis, like a luxu
-```
-...
-
-**[View full prompt →](./cases/korean-outfit-lookbook-animation-video.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT Image 2.5
-- **Media Type:** Video
-- **Fashion Use Case:** Luxury catalog lookbook animation with synchronized full-outfit model turn and rotating product cutouts
-- **Content Category:** Lookbook Video
-- **Product Category:** Full Outfit
-- **Creator:** TSUBAKI (@AI__TSUBAKI)
-- **Source:** [View original source](https://x.com/AI__TSUBAKI/status/2102459655700287648)
-
----
-
-### No. 13: Luxury Burgundy Sandal Footwear Commercial
-
-#### ▶️ Video Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/amplify_video_thumb/2102992363417448448/img/m7Ak2MBPUW34Dz20.jpg" width="460" alt="Luxury Burgundy Sandal Footwear Commercial">
-</div>
-
-**[Watch original video →](https://x.com/im_shahid7/status/2102993063237038188)**
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Shoes · Reference-locked luxury sandal cinematic footwear advertising with strict product consistency · Video.
-
-#### 💬 Prompt Preview
-
-```
-The luxury is here
-Made with GPT IMAGE 2.5 and Seedance 2.5 on @PixVerse 
-Prompt:
-Using the supplied reference image as the exact product reference, create an ultra-premium cinematic fashion advertising film for the same fictional burgundy luxury sandal.
-
-PRODUCT CONSISTENCY:
-The sandal must remain EXACTLY the same throughout the entire sequence. Preserve its deep burgundy/oxblood color, oversized sculptural silhouette, architectural platform sole, asymmetric straps, dark-chrome hardware, stitching, embossed geometric emblem, proportions, materials and construction. Never redesign, morph, duplicate or replace the product.
-
-CONCEPT:
-A futuristic luxury footwear campaign introducing the sandal as an iconic fashion object.
-
-The film should feel like a global premium fashion advertisement — sophisticated, cinematic, minimal, bold and expensive.
-
-VISUAL STYLE:
-Ultra-photorealistic luxury commercial.
-Dark futuristic fashion runway.
-```
-...
-
-**[View full prompt →](./cases/luxury-burgundy-sandal-footwear-commercial.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT IMAGE 2.5
-- **Media Type:** Video
-- **Fashion Use Case:** Reference-locked luxury sandal cinematic footwear advertising with strict product consistency
-- **Content Category:** Product Commercial
-- **Product Category:** Shoes
-- **Creator:** Al-Shamus (@im_shahid7)
-- **Source:** [View original source](https://x.com/im_shahid7/status/2102993063237038188)
-
----
-
-### No. 14: Luxury Footwear Hosiery Campaign Poster
+### No. 11: Luxury Footwear Hosiery Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -596,7 +467,7 @@ Medium full-body studio framing on a white seamless background, slightly low eye
 
 ---
 
-### No. 15: Luxury Shopping Bag Campaign Poster
+### No. 12: Luxury Shopping Bag Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -631,7 +502,7 @@ Use a vertical poster format at eye level to slightly low angle, with a large pa
 
 ---
 
-### No. 16: Luxury Spy Handbag Red Carpet Commercial
+### No. 13: Luxury Spy Handbag Red Carpet Commercial
 
 #### 🖼️ Result Preview
 
@@ -666,7 +537,7 @@ TITLE: AGENT DUO CANTIK — SPY BAG RED CARPETDURATION: 30 secondsASPECT RATIO: 
 
 ---
 
-### No. 17: Luxury Swimwear Underwater Campaign Poster
+### No. 14: Luxury Swimwear Underwater Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -703,7 +574,7 @@ The model forms a long central vertical figure suspended in turquoise water. The
 
 ---
 
-### No. 18: Maroon Canvas High-Top Campaign Poster
+### No. 15: Maroon Canvas High-Top Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -740,7 +611,7 @@ A large faded teal rectangle fills most of the background, with the oversized ti
 
 ---
 
-### No. 19: Menswear Capsule Wardrobe Editorial Collage
+### No. 16: Menswear Capsule Wardrobe Editorial Collage
 
 #### 🖼️ Result Preview
 
@@ -774,7 +645,7 @@ Create a freeform fashion-editorial collage of me in 8 distinct full-body casual
 
 ---
 
-### No. 20: Minimalist burnt-orange fashion editorial poster with panel cutout
+### No. 17: Minimalist burnt-orange fashion editorial poster with panel cutout
 
 #### 🖼️ Result Preview
 
@@ -813,7 +684,7 @@ Use warm studio lighting, soft natural skin texture, subtle shadows,
 
 ---
 
-### No. 21: Minimalist Vogue-style editorial cover with oversized white shirt
+### No. 18: Minimalist Vogue-style editorial cover with oversized white shirt
 
 #### 🖼️ Result Preview
 
@@ -848,7 +719,7 @@ At the top, add a large black high-fashion magazine masthead reading “VOG
 
 ---
 
-### No. 22: Monochrome Streetwear Jersey Campaign Poster
+### No. 19: Monochrome Streetwear Jersey Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -891,7 +762,7 @@ Add a ch
 
 ---
 
-### No. 23: Overhead Racing Suit Campaign Poster
+### No. 20: Overhead Racing Suit Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -928,7 +799,7 @@ The top-cropped car creates the first heavy black mechanical shape. The walking 
 
 ---
 
-### No. 24: Pastel Crochet Outfit Fashion Editorial
+### No. 21: Pastel Crochet Outfit Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -960,7 +831,7 @@ A beautiful young woman with long, flowing dark wavy hair, wearing a soft pink b
 
 ---
 
-### No. 25: Powder-Blue Trunk Bag Campaign Poster
+### No. 22: Powder-Blue Trunk Bag Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -997,7 +868,7 @@ Two tall red sculptural slabs stand at the left and right edges, with cool teal 
 
 ---
 
-### No. 26: Rouge Fold Evening Dress Campaign Poster
+### No. 23: Rouge Fold Evening Dress Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -1034,7 +905,7 @@ The model and dress form the main photographic layer. A square embedded product 
 
 ---
 
-### No. 27: Scarlet Resort Knit Dress Campaign Poster
+### No. 24: Scarlet Resort Knit Dress Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -1071,7 +942,7 @@ The scarlet knit dress is the dominant product mass, forming a rounded sculptura
 
 ---
 
-### No. 28: White Tank Denim Editorial Portrait
+### No. 25: White Tank Denim Editorial Portrait
 
 #### 🖼️ Result Preview
 
@@ -1104,7 +975,7 @@ Hyper-realistic IMAX-level Netflix-style cinematic fashion editorial portrait, 9
 
 ---
 
-### No. 29: Y2K Luxury Sneaker Campaign Editorial
+### No. 26: Y2K Luxury Sneaker Campaign Editorial
 
 #### 🖼️ Result Preview
 
